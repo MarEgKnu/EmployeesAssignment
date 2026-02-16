@@ -1,0 +1,79 @@
+getSalary partitions:
+
+base salary: 20000, 20000.01, 53043.13, 99999.99, 100000.00
+
+educational level: none, primary, secondary, teritary
+
+getDiscount partitions
+
+years of employement: 0, 1, 23, 9999
+
+
+getShippingCosts partitions:
+
+0%: Denmark, Norway, Sweden
+50%: Iceland, Finland,
+100% other
+
+
+
+setCpr partitions:
+null-terminator chatacter in input,
+spaces,
+newline,
+letters,
+valid input
+
+setFirstName partitions
+
+valid: 1 character, 2 characters, 29 characters, 30 characters, x characters with dash, space
+
+Invalid: empty string. 31 charaters, 99 characters, null terminator, newline
+
+setLastName partitions
+
+valid: 1 character, 2 characters, 29 characters, 30 characters, x characters with dash, space
+
+Invalid: empty string. 31 charaters, 99 characters, null terminator, newline
+
+setDepartment partitions
+
+valid: HR, finance etc
+
+invalid: number leading an undefined enum
+
+setBaseSalary partitions
+
+valid: 20000.0, 20000.01, 54343.12, 99999.99, 100000
+
+invalid: 19999.99, 19999.98, 0, -0.01, -0.02, -34354.34
+
+
+setEducationalLevel partitions
+
+valid: none, primary, secondary etc
+
+invalid: number leading an undefined enum
+
+
+setDateOfBirth partitions
+
+valid: exactly 18 years ago, 34 years ago, 99 years go
+
+invalid: 18 years minus 1 day ago, 18 years minus 2 days ago, 6 years ago, 0 years ago
+
+setDateOfEmployment partitions
+
+valid: today, yesterday, 2 years ago
+
+invalid: tomorrow, 1 year in the future
+
+
+
+
+
+
+
+
+
+
